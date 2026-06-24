@@ -1,0 +1,11 @@
+venv/
+.vscode/
+
+__pycache__/
+*.pyc
+
+.ipynb_checkpoints/
+
+models/*.pkl
+
+database/*.db
